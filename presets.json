@@ -1,0 +1,47 @@
+[
+  {
+    "id": "campaign",
+    "label": "Campaign",
+    "description": "Shows leveling gear, low orbs, and all gems",
+    "filename": "poe2-campaign.filter",
+    "blocks": 14,
+    "lines": 153,
+    "generatorUrl": "https://poe2lootfilter.app/?s=campaign&t=classic-gold&vol=240&bm=1&mm=1&cs=1&ca=1&cb=1&cl=1&wt=1&pt=1&lk=1&gl=1&uq=1&ql=1&sk=1&hg=0&al=25"
+  },
+  {
+    "id": "semi-strict",
+    "label": "Semi-Strict",
+    "description": "Keeps low currency, hides early junk bases",
+    "filename": "poe2-semi-strict.filter",
+    "blocks": 16,
+    "lines": 166,
+    "generatorUrl": "https://poe2lootfilter.app/?s=semi-strict&t=classic-gold&vol=240&bm=1&mm=1&cs=1&ca=1&cb=1&cl=1&wt=1&pt=1&lk=1&gl=5&uq=1&ql=1&sk=1&hg=1&al=45"
+  },
+  {
+    "id": "strict",
+    "label": "Strict",
+    "description": "Hides low orbs & scrolls, Waystones T5+",
+    "filename": "poe2-strict.filter",
+    "blocks": 17,
+    "lines": 169,
+    "generatorUrl": "https://poe2lootfilter.app/?s=strict&t=classic-gold&vol=240&bm=1&mm=1&cs=1&ca=1&cb=1&cl=0&wt=5&pt=1&lk=1&gl=11&uq=1&ql=1&sk=1&hg=1&al=65"
+  },
+  {
+    "id": "very-strict",
+    "label": "Very Strict",
+    "description": "Endgame mapping, Waystones T10+, Gems Lv15+",
+    "filename": "poe2-very-strict.filter",
+    "blocks": 16,
+    "lines": 158,
+    "generatorUrl": "https://poe2lootfilter.app/?s=very-strict&t=classic-gold&vol=240&bm=1&mm=1&cs=1&ca=1&cb=1&cl=0&wt=10&pt=1&lk=1&gl=15&uq=1&ql=0&sk=1&hg=1&al=72"
+  },
+  {
+    "id": "uber-strict",
+    "label": "Uber-Strict",
+    "description": "Juiced T14+ maps, S/A currency & high gems only",
+    "filename": "poe2-uber-strict.filter",
+    "blocks": 15,
+    "lines": 142,
+    "generatorUrl": "https://poe2lootfilter.app/?s=uber-strict&t=classic-gold&vol=240&bm=1&mm=1&cs=1&ca=1&cb=0&cl=0&wt=14&pt=1&lk=1&gl=18&uq=1&ql=0&sk=0&hg=1&al=78"
+  }
+]
