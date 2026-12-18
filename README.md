@@ -27,6 +27,12 @@ All presets use the **Classic Gold** theme, sound volume 240, drop beams on, min
 
 Need different colors, neon/minimalist themes, custom sound volume, or a different Waystone/gem threshold? Customize and export instantly at **[PoE2LootFilter.app](https://poe2lootfilter.app/)**.
 
+## Specialized Pages & Code Builder
+
+- **[PoE 2 Leveling Loot Filter](https://poe2lootfilter.app/poe2-leveling-loot-filter)** — Campaign-tuned preset keeping currency, uncut gems, and salvage upgrades visible.
+- **[PoE 2 Ritual Loot Filter](https://poe2lootfilter.app/poe2-ritual-loot-filter)** — Endgame altar farming presets highlighting *An Audience with the King*, high-tier Omens, and Ritual Precursor Tablets.
+- **[PoE 2 Loot Filter Code Builder](https://poe2lootfilter.app/poe2-loot-filter-code)** — Ready-to-copy v1.0 `.filter` code snippets and visual custom rule block generator.
+
 ## Install
 
 ### PC & Steam (Windows)
